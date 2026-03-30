@@ -1,0 +1,4 @@
+"species","total_count","avg_sepal_length","avg_sepal_width","avg_petal_length","avg_petal_width","min_sepal_length","min_sepal_width","min_petal_length","min_petal_width","max_sepal_length","max_sepal_width","max_petal_length","max_petal_width"
+"setosa",50,5.005999999999999,3.428000000000001,1.4620000000000002,0.2459999999999999,4.3,2.3,1.0,0.1,5.8,4.4,1.9,0.6
+"virginica",50,6.587999999999998,2.9739999999999998,5.552,2.026,4.9,2.2,4.5,1.4,7.9,3.8,6.9,2.5
+"versicolor",50,5.936,2.7700000000000005,4.26,1.3259999999999998,4.9,2.0,3.0,1.0,7.0,3.4,5.1,1.8
